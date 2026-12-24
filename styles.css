@@ -1,7 +1,7 @@
 :root {
     --bg-color: #0b0d12;
     --card-bg: rgba(22, 27, 38, 0.7);
-    --primary-diamond: #00d2ff;
+    --primary-diamond: #3a7bd5;
     --secondary-diamond: #3a7bd5;
     --text-main: #f0f4f8;
     --text-muted: #94a3b8;
@@ -27,18 +27,6 @@ a {
     display: inline-block;
 }
 
-/* --- EFFETS D'ARRIÈRE-PLAN --- */
-.glow-bg {
-    position: absolute;
-    top: -100px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 600px;
-    height: 600px;
-    background: radial-gradient(circle, rgba(0, 210, 255, 0.15) 0%, rgba(0, 0, 0, 0) 70%);
-    z-index: -1;
-    pointer-events: none;
-}
 
 /* --- NAVBAR --- */
 header {
@@ -56,8 +44,8 @@ header {
 .logo {
     font-size: 1.5rem;
     font-weight: 800;
-    letter-spacing: 1px;
-    background: linear-gradient(135deg, var(--primary-diamond), var(--secondary-diamond));
+    letter-spacing: 3px;
+    background: rgb(255, 255, 255);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     display: flex;
@@ -128,7 +116,7 @@ nav a:hover {
 }
 
 .hero h1 {
-    font-size: 3.5rem;
+    font-size: 2rem;
     font-weight: 800;
     line-height: 1.2;
     margin-bottom: 1.5rem;
@@ -162,7 +150,7 @@ nav a:hover {
 
 .btn-primary {
     background: linear-gradient(135deg, var(--primary-diamond), var(--secondary-diamond));
-    color: #000;
+    color: #ffffff;
     box-shadow: 0 4px 20px rgba(0, 210, 255, 0.3);
 }
 
